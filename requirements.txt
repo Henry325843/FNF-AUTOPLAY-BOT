@@ -1,0 +1,6 @@
+mss
+opencv-python
+numpy
+pydirectinput
+PyQt6
+PyQt6-Fluent-Widgets
